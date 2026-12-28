@@ -16,6 +16,8 @@
 - `图片内容搜索.spec`：PyInstaller 打包配置
 - `requirements.txt`：Python 依赖清单
 
+<img width="782" height="612" alt="图片OCR文字检索工具(_2026-12-28" src="https://github.com/user-attachments/assets/de064be2-59c9-4c1c-a2b3-ffb024585325" />
+
 ## 快速开始
 ```bash
 pip install -r requirements.txt
