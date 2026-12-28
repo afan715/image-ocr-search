@@ -20,11 +20,12 @@
 ```bash
 pip install -r requirements.txt
 python 图片内容搜索.py
+```
 
 打包可选：
-
-Bash
+```bash
 pyinstaller 图片内容搜索.spec
+```
 
 
 
