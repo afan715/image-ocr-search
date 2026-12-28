@@ -1,0 +1,3 @@
+Pillow
+rapidocr-onnxruntime
+pystray
