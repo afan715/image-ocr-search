@@ -1,0 +1,11 @@
+# 本地 OCR 缓存与配置库
+ocr_cache.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Python / PyInstaller 产物
+__pycache__/
+*.py[cod]
+build/
+dist/
